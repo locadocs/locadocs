@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.4.0](https://github.com/locadocs/locadocs/compare/v0.3.3...v0.4.0) (2026-12-27)
+
+
+### Features
+
+* **ui:** improve home and viewer screens, prerender the page, speed up PDF and AVIF ([@k1enn](https://github.com/k1enn)) ([e9a7098](https://github.com/locadocs/locadocs/commit/e9a7098b19069cef559027d37be16e501b2a08cd))
+* **ui:** improve home and viewer screens, prerender the page, speed up PDF and AVIF ([@k1enn](https://github.com/k1enn)) ([5b89fbc](https://github.com/locadocs/locadocs/commit/5b89fbc1c6857adbea3b739ca4e482bdcecb0f57))
+
+
+### Bug Fixes
+
+* handle cancelled page changes ([@k1enn](https://github.com/k1enn)) ([1909ed5](https://github.com/locadocs/locadocs/commit/1909ed5324b6cdc47baf467ed5599cb710bae8e4))
+* queue Exact PDF calls ([@k1enn](https://github.com/k1enn)) ([8b3be5d](https://github.com/locadocs/locadocs/commit/8b3be5ddeb085cb1b269ff9fb26a593797b63001))
+
 ## [0.3.3](https://github.com/locadocs/locadocs/compare/v0.3.2...v0.3.3) (2026-12-25)
 
 
