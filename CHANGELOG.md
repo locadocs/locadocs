@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/locadocs/locadocs/compare/v0.4.0...v0.4.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **security:** report Trusted Types violations ([#28](https://github.com/locadocs/locadocs/issues/28)) (@LuanPham-44266) ([d31ed2d](https://github.com/locadocs/locadocs/commit/d31ed2d749bfc448c21bed0564810873da043f20))
+
 ## [0.4.0](https://github.com/locadocs/locadocs/compare/v0.3.3...v0.4.0) (2026-12-27)
 
 
