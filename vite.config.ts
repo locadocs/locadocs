@@ -21,14 +21,19 @@ const csp =
   "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' blob: data:; connect-src 'self'" +
   tOrigin +
   " blob: data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+const cspReportOnly = "require-trusted-types-for 'script'"
 // LibreOffice's Embind glue builds functions with eval; only its own iframe and threads under /lo/ get it.
 const loCsp = csp.replace("'wasm-unsafe-eval'", "'wasm-unsafe-eval' 'unsafe-eval'").replace("frame-ancestors 'none'", "frame-ancestors 'self'")
+
 const cspFor =
   (page: string): Connect.NextHandleFunction =>
   (req, res, next) => {
-    res.setHeader('Content-Security-Policy', req.url?.startsWith('/lo/') ? loCsp : page)
+    const lo = req.url?.startsWith('/lo/')
+    res.setHeader('Content-Security-Policy', lo ? loCsp : page)
+    if (!lo) res.setHeader('Content-Security-Policy-Report-Only', cspReportOnly)
     next()
   }
+
 const lines = (h: Record<string, string>) =>
   Object.entries(h)
     .map(([k, v]) => `  ${k}: ${v}`)
